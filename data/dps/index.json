@@ -3,14 +3,14 @@
   "source": "Mythicstats",
   "source_url": "https://mythicstats.com/dps",
   "period_source": "https://mythicstats.com/period",
-  "last_collected": "2026-11-27T11:17:01.769173+09:00",
+  "last_collected": "2026-12-04T11:59:25.120023+09:00",
   "metric": "Overall dungeon DPS from Warcraft Logs, including noncombat time",
   "keys": "source period-specific",
   "seasons": [
     "mid1",
     "mid2"
   ],
-  "expected_periods": 36,
+  "expected_periods": 37,
   "missing_periods": [
     1056,
     1057,
@@ -178,15 +178,26 @@
     {
       "period": 1091,
       "season": "mid2"
+    },
+    {
+      "period": 1092,
+      "season": "mid2"
     }
   ],
   "periods": [
+    {
+      "period": 1092,
+      "season": "mid2",
+      "file": "period-1092.json",
+      "spec_count": 40,
+      "captured_at": "2026-12-04T11:59:25.120023+09:00"
+    },
     {
       "period": 1091,
       "season": "mid2",
       "file": "period-1091.json",
       "spec_count": 40,
-      "captured_at": "2026-11-27T11:17:01.769173+09:00"
+      "captured_at": "2026-12-04T11:59:25.120023+09:00"
     },
     {
       "period": 1090,
