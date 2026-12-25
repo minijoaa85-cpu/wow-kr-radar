@@ -1,7 +1,7 @@
 {
   "period": 1094,
   "season": "mid2",
-  "captured_at": "2026-12-18T15:12:06.050260+09:00",
+  "captured_at": "2026-12-25T16:22:08.378918+09:00",
   "source": "Mythicstats",
   "source_url": "https://mythicstats.com/dps?period=1094",
   "scope": "Mythic+ dungeon-wide DPS; all 3 roles from source",
@@ -14,9 +14,9 @@
       "role": "damage",
       "rank": 1,
       "tier": "S",
-      "avg_dps": 482000,
-      "top_dps": 639000,
-      "runs": 532
+      "avg_dps": 476000,
+      "top_dps": 632000,
+      "runs": 1900
     },
     {
       "spec": "subtlety",
@@ -25,9 +25,9 @@
       "role": "damage",
       "rank": 2,
       "tier": "A",
-      "avg_dps": 424000,
-      "top_dps": 560000,
-      "runs": 3500
+      "avg_dps": 435000,
+      "top_dps": 562000,
+      "runs": 12000
     },
     {
       "spec": "arms",
@@ -35,10 +35,10 @@
       "name": "arms warrior",
       "role": "damage",
       "rank": 3,
-      "tier": "C",
-      "avg_dps": 387000,
-      "top_dps": 504000,
-      "runs": 3600
+      "tier": "B",
+      "avg_dps": 396000,
+      "top_dps": 507000,
+      "runs": 13000
     },
     {
       "spec": "elemental",
@@ -47,9 +47,9 @@
       "role": "damage",
       "rank": 4,
       "tier": "C",
-      "avg_dps": 383000,
-      "top_dps": 496000,
-      "runs": 3300
+      "avg_dps": 390000,
+      "top_dps": 500000,
+      "runs": 12000
     },
     {
       "spec": "frost",
@@ -58,31 +58,31 @@
       "role": "damage",
       "rank": 5,
       "tier": "C",
-      "avg_dps": 372000,
-      "top_dps": 519000,
-      "runs": 865
-    },
-    {
-      "spec": "demonology",
-      "class": "warlock",
-      "name": "demonology warlock",
-      "role": "damage",
-      "rank": 6,
-      "tier": "C",
-      "avg_dps": 370000,
-      "top_dps": 514000,
-      "runs": 1300
+      "avg_dps": 375000,
+      "top_dps": 525000,
+      "runs": 3800
     },
     {
       "spec": "devourer",
       "class": "demon-hunter",
       "name": "devourer demon-hunter",
       "role": "damage",
+      "rank": 6,
+      "tier": "C",
+      "avg_dps": 371000,
+      "top_dps": 509000,
+      "runs": 4400
+    },
+    {
+      "spec": "demonology",
+      "class": "warlock",
+      "name": "demonology warlock",
+      "role": "damage",
       "rank": 7,
       "tier": "C",
       "avg_dps": 370000,
-      "top_dps": 506000,
-      "runs": 1000
+      "top_dps": 515000,
+      "runs": 5300
     },
     {
       "spec": "windwalker",
@@ -91,97 +91,97 @@
       "role": "damage",
       "rank": 8,
       "tier": "D",
-      "avg_dps": 361000,
-      "top_dps": 495000,
-      "runs": 279
-    },
-    {
-      "spec": "retribution",
-      "class": "paladin",
-      "name": "retribution paladin",
-      "role": "damage",
-      "rank": 9,
-      "tier": "D",
-      "avg_dps": 359000,
-      "top_dps": 506000,
-      "runs": 2100
-    },
-    {
-      "spec": "unholy",
-      "class": "death-knight",
-      "name": "unholy death-knight",
-      "role": "damage",
-      "rank": 10,
-      "tier": "D",
-      "avg_dps": 357000,
-      "top_dps": 490000,
-      "runs": 343
+      "avg_dps": 362000,
+      "top_dps": 507000,
+      "runs": 1200
     },
     {
       "spec": "arcane",
       "class": "mage",
       "name": "arcane mage",
       "role": "damage",
+      "rank": 9,
+      "tier": "D",
+      "avg_dps": 359000,
+      "top_dps": 470000,
+      "runs": 9900
+    },
+    {
+      "spec": "retribution",
+      "class": "paladin",
+      "name": "retribution paladin",
+      "role": "damage",
+      "rank": 10,
+      "tier": "D",
+      "avg_dps": 359000,
+      "top_dps": 507000,
+      "runs": 9200
+    },
+    {
+      "spec": "unholy",
+      "class": "death-knight",
+      "name": "unholy death-knight",
+      "role": "damage",
       "rank": 11,
       "tier": "D",
       "avg_dps": 354000,
-      "top_dps": 462000,
-      "runs": 2400
-    },
-    {
-      "spec": "feral",
-      "class": "druid",
-      "name": "feral druid",
-      "role": "damage",
-      "rank": 12,
-      "tier": "D",
-      "avg_dps": 354000,
-      "top_dps": 523000,
-      "runs": 276
+      "top_dps": 479000,
+      "runs": 1600
     },
     {
       "spec": "enhancement",
       "class": "shaman",
       "name": "enhancement shaman",
       "role": "damage",
+      "rank": 12,
+      "tier": "D",
+      "avg_dps": 353000,
+      "top_dps": 472000,
+      "runs": 2300
+    },
+    {
+      "spec": "feral",
+      "class": "druid",
+      "name": "feral druid",
+      "role": "damage",
       "rank": 13,
       "tier": "D",
-      "avg_dps": 354000,
-      "top_dps": 478000,
-      "runs": 542
+      "avg_dps": 353000,
+      "top_dps": 527000,
+      "runs": 1300
+    },
+    {
+      "spec": "fire",
+      "class": "mage",
+      "name": "fire mage",
+      "role": "damage",
+      "rank": 14,
+      "tier": "D",
+      "avg_dps": 351000,
+      "top_dps": 472000,
+      "runs": 507
     },
     {
       "spec": "survival",
       "class": "hunter",
       "name": "survival hunter",
       "role": "damage",
-      "rank": 14,
+      "rank": 15,
       "tier": "D",
-      "avg_dps": 352000,
+      "avg_dps": 350000,
       "top_dps": 483000,
-      "runs": 150
+      "runs": 638
     },
     {
       "spec": "havoc",
       "class": "demon-hunter",
       "name": "havoc demon-hunter",
       "role": "damage",
-      "rank": 15,
-      "tier": "D",
-      "avg_dps": 347000,
-      "top_dps": 456000,
-      "runs": 672
-    },
-    {
-      "spec": "affliction",
-      "class": "warlock",
-      "name": "affliction warlock",
-      "role": "damage",
       "rank": 16,
       "tier": "D",
-      "avg_dps": 343000,
-      "top_dps": 431000,
-      "runs": 119
+      "avg_dps": 341000,
+      "top_dps": 452000,
+      "runs": 2800
     },
     {
       "spec": "marksmanship",
@@ -190,64 +190,64 @@
       "role": "damage",
       "rank": 17,
       "tier": "D",
-      "avg_dps": 342000,
-      "top_dps": 441000,
-      "runs": 194
-    },
-    {
-      "spec": "fire",
-      "class": "mage",
-      "name": "fire mage",
-      "role": "damage",
-      "rank": 18,
-      "tier": "D",
-      "avg_dps": 338000,
-      "top_dps": 456000,
-      "runs": 100
-    },
-    {
-      "spec": "fury",
-      "class": "warrior",
-      "name": "fury warrior",
-      "role": "damage",
-      "rank": 19,
-      "tier": "D",
-      "avg_dps": 337000,
-      "top_dps": 475000,
-      "runs": 310
+      "avg_dps": 339000,
+      "top_dps": 445000,
+      "runs": 808
     },
     {
       "spec": "beast-mastery",
       "class": "hunter",
       "name": "beast-mastery hunter",
       "role": "damage",
+      "rank": 18,
+      "tier": "F",
+      "avg_dps": 332000,
+      "top_dps": 457000,
+      "runs": 6100
+    },
+    {
+      "spec": "affliction",
+      "class": "warlock",
+      "name": "affliction warlock",
+      "role": "damage",
+      "rank": 19,
+      "tier": "F",
+      "avg_dps": 331000,
+      "top_dps": 445000,
+      "runs": 554
+    },
+    {
+      "spec": "fury",
+      "class": "warrior",
+      "name": "fury warrior",
+      "role": "damage",
       "rank": 20,
       "tier": "F",
       "avg_dps": 331000,
-      "top_dps": 456000,
+      "top_dps": 455000,
       "runs": 1300
+    },
+    {
+      "spec": "destruction",
+      "class": "warlock",
+      "name": "destruction warlock",
+      "role": "damage",
+      "rank": 21,
+      "tier": "F",
+      "avg_dps": 324000,
+      "top_dps": 459000,
+      "runs": 517
     },
     {
       "spec": "shadow",
       "class": "priest",
       "name": "shadow priest",
       "role": "damage",
-      "rank": 21,
-      "tier": "F",
-      "avg_dps": 326000,
-      "top_dps": 431000,
-      "runs": 396
-    },
-    {
-      "spec": "balance",
-      "class": "druid",
-      "name": "balance druid",
-      "role": "damage",
       "rank": 22,
       "tier": "F",
-      "avg_dps": 315000,
-      "top_dps": 434000,
-      "runs": 315
+      "avg_dps": 320000,
+      "top_dps": 442000,
+      "runs": 1600
     },
     {
       "spec": "outlaw",
@@ -256,9 +256,9 @@
       "role": "damage",
       "rank": 23,
       "tier": "F",
-      "avg_dps": 313000,
-      "top_dps": 387000,
-      "runs": 59
+      "avg_dps": 316000,
+      "top_dps": 419000,
+      "runs": 184
     },
     {
       "spec": "frost",
@@ -267,31 +267,31 @@
       "role": "damage",
       "rank": 24,
       "tier": "F",
-      "avg_dps": 312000,
-      "top_dps": 452000,
-      "runs": 272
+      "avg_dps": 314000,
+      "top_dps": 458000,
+      "runs": 1200
+    },
+    {
+      "spec": "balance",
+      "class": "druid",
+      "name": "balance druid",
+      "role": "damage",
+      "rank": 25,
+      "tier": "F",
+      "avg_dps": 313000,
+      "top_dps": 435000,
+      "runs": 1400
     },
     {
       "spec": "augmentation",
       "class": "evoker",
       "name": "augmentation evoker",
       "role": "damage",
-      "rank": 25,
-      "tier": "F",
-      "avg_dps": 311000,
-      "top_dps": 431000,
-      "runs": 133
-    },
-    {
-      "spec": "destruction",
-      "class": "warlock",
-      "name": "destruction warlock",
-      "role": "damage",
       "rank": 26,
       "tier": "F",
-      "avg_dps": 311000,
-      "top_dps": 408000,
-      "runs": 96
+      "avg_dps": 309000,
+      "top_dps": 449000,
+      "runs": 609
     },
     {
       "spec": "devastation",
@@ -300,9 +300,9 @@
       "role": "damage",
       "rank": 27,
       "tier": "F",
-      "avg_dps": 302000,
-      "top_dps": 378000,
-      "runs": 98
+      "avg_dps": 308000,
+      "top_dps": 404000,
+      "runs": 372
     },
     {
       "spec": "blood",
@@ -311,9 +311,9 @@
       "role": "tank",
       "rank": 1,
       "tier": "S",
-      "avg_dps": 248000,
-      "top_dps": 348000,
-      "runs": 2800
+      "avg_dps": 250000,
+      "top_dps": 349000,
+      "runs": 10000
     },
     {
       "spec": "guardian",
@@ -322,9 +322,9 @@
       "role": "tank",
       "rank": 2,
       "tier": "C",
-      "avg_dps": 202000,
-      "top_dps": 292000,
-      "runs": 2800
+      "avg_dps": 204000,
+      "top_dps": 294000,
+      "runs": 11000
     },
     {
       "spec": "protection",
@@ -334,8 +334,8 @@
       "rank": 3,
       "tier": "C",
       "avg_dps": 197000,
-      "top_dps": 281000,
-      "runs": 470
+      "top_dps": 295000,
+      "runs": 2300
     },
     {
       "spec": "vengeance",
@@ -344,9 +344,9 @@
       "role": "tank",
       "rank": 4,
       "tier": "D",
-      "avg_dps": 186000,
-      "top_dps": 289000,
-      "runs": 350
+      "avg_dps": 187000,
+      "top_dps": 286000,
+      "runs": 1600
     },
     {
       "spec": "protection",
@@ -355,9 +355,9 @@
       "role": "tank",
       "rank": 5,
       "tier": "D",
-      "avg_dps": 180000,
-      "top_dps": 264000,
-      "runs": 1400
+      "avg_dps": 182000,
+      "top_dps": 268000,
+      "runs": 5600
     },
     {
       "spec": "brewmaster",
@@ -366,9 +366,9 @@
       "role": "tank",
       "rank": 6,
       "tier": "F",
-      "avg_dps": 166000,
-      "top_dps": 252000,
-      "runs": 224
+      "avg_dps": 165000,
+      "top_dps": 255000,
+      "runs": 863
     },
     {
       "spec": "preservation",
@@ -378,8 +378,8 @@
       "rank": 1,
       "tier": "S",
       "avg_dps": 78000,
-      "top_dps": 132000,
-      "runs": 187
+      "top_dps": 151000,
+      "runs": 799
     },
     {
       "spec": "holy",
@@ -388,9 +388,9 @@
       "role": "healer",
       "rank": 2,
       "tier": "A",
-      "avg_dps": 62000,
-      "top_dps": 106000,
-      "runs": 3700
+      "avg_dps": 65000,
+      "top_dps": 108000,
+      "runs": 13000
     },
     {
       "spec": "mistweaver",
@@ -399,9 +399,9 @@
       "role": "healer",
       "rank": 3,
       "tier": "A",
-      "avg_dps": 61000,
-      "top_dps": 86000,
-      "runs": 341
+      "avg_dps": 62000,
+      "top_dps": 89000,
+      "runs": 1400
     },
     {
       "spec": "restoration",
@@ -411,8 +411,8 @@
       "rank": 4,
       "tier": "C",
       "avg_dps": 45000,
-      "top_dps": 68000,
-      "runs": 1900
+      "top_dps": 72000,
+      "runs": 7400
     },
     {
       "spec": "discipline",
@@ -423,7 +423,7 @@
       "tier": "D",
       "avg_dps": 37000,
       "top_dps": 59000,
-      "runs": 344
+      "runs": 1300
     },
     {
       "spec": "holy",
@@ -433,8 +433,8 @@
       "rank": 6,
       "tier": "F",
       "avg_dps": 25000,
-      "top_dps": 59000,
-      "runs": 1200
+      "top_dps": 61000,
+      "runs": 6000
     },
     {
       "spec": "restoration",
@@ -443,9 +443,9 @@
       "role": "healer",
       "rank": 7,
       "tier": "F",
-      "avg_dps": 20000,
-      "top_dps": 67000,
-      "runs": 413
+      "avg_dps": 21000,
+      "top_dps": 73000,
+      "runs": 1800
     }
   ],
   "status": "ok"
